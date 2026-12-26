@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Analytics vs Business Analytics in 2027</title>
+<meta name="description" content="Compare skills, tools, job roles and salary for data and business analysts in India.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10233f;--blue:#3776ab;--sun:#ffd43b;--gold:#f2c811;--orange:#e8762d;--mist:#eef4fa}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:17px/1.65 'DM Sans',sans-serif;background:var(--mist);color:var(--ink)}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.08}
+h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:12px}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.w{width:min(1100px,92%);margin:auto}
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:5}
+header .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:14px 0}
+header a{text-decoration:none;margin-right:14px}header b{font-family:'Bricolage Grotesque';color:var(--sun)}
+.hero{background:var(--ink);color:#fff;padding:56px 0 40px}
+h1{font-size:clamp(2.5rem,7vw,5.2rem);max-width:13ch}
+.hero p{max-width:56ch;margin:18px 0}
+button{font:700 1rem 'DM Sans';border:2px solid currentColor;background:none;color:inherit;border-radius:40px;padding:10px 20px;cursor:pointer}
+button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.modes{display:flex;gap:10px;flex-wrap:wrap}
+canvas{display:block;width:100%;height:340px;margin-top:20px}
+#cap{min-height:3.3em;color:var(--sun)}
+section{padding:72px 0}
+.duo{display:grid;grid-template-columns:1fr 1fr;margin-top:24px;border-radius:28px;overflow:hidden}
+.duo div{padding:34px}.duo .d{background:var(--blue);color:#fff}.duo .b{background:var(--gold)}
+.duo h3{font-size:1.8rem;margin-bottom:10px}
+.quiz{background:#fff;border-radius:28px;padding:34px;text-align:center}
+.scale{height:110px;position:relative;margin:20px auto;max-width:460px}
+.beam{position:absolute;top:35px;left:0;width:100%;height:10px;background:var(--ink);border-radius:9px;transition:transform .5s;display:flex;justify-content:space-between}
+.beam span{margin-top:14px;font-weight:700;padding:4px 14px;border-radius:9px;height:fit-content;background:var(--blue);color:#fff}
+.beam span+span{background:var(--gold);color:var(--ink)}
+.scale:after{content:"";position:absolute;left:calc(50% - 30px);top:45px;border:30px solid transparent;border-bottom:55px solid var(--orange);border-top:0}
+#ans{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.bar{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:14px;align-items:center;margin:14px 0}
+.bar i{display:block;font-style:normal;font-weight:700;background:var(--c);border-radius:0 30px 30px 0;padding:8px 14px;width:var(--v);min-width:92px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:26px}
+.tool{background:#fff;border-radius:6px 40px 6px 6px;padding:26px;text-decoration:none;border-bottom:10px solid var(--c);transition:transform .25s}
+.tool:hover{transform:translateY(-8px) rotate(-1deg)}.tool h3{margin-bottom:10px;font-size:1.45rem}
+.tool u{display:block;margin-top:16px;font-weight:700}
+.shelf{background:var(--ink);color:#fff}
+.read{border-left:8px solid var(--c);background:#1b3358;padding:24px;border-radius:4px 20px 20px 4px;text-decoration:none;font:600 1.25rem/1.3 'Bricolage Grotesque'}
+.read:hover{background:#25446f}
+footer{background:var(--sun);padding:44px 0}
+@media(max-width:700px){.duo,.bar{grid-template-columns:1fr}canvas{height:270px}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>Split Signal</b><nav><a href="#roles">Roles</a><a href="#test">Self test</a><a href="#pay">Salary</a><a href="#tools">Courses</a><a href="#read">Guides</a></nav></div></header>
+
+<div class="hero"><div class="w">
+<h1>Same data. Two different minds.</h1>
+<p>Data Analytics vs Business Analytics in 2027: skills, tools, job roles and salary comparison in India. Tap a mode and watch one pile of records change shape.</p>
+<div class="modes"><button data-m="0" aria-pressed="true">Raw data</button><button data-m="1" aria-pressed="false">Data analyst view</button><button data-m="2" aria-pressed="false">Business analyst view</button></div>
+<canvas id="c" role="img" aria-label="Dots rearranging into a bar chart or a process flow"></canvas>
+<p id="cap">Thousands of orders, clicks and complaints. No story yet.</p>
+</div></div>
+
+<section id="roles" class="w"><h2>Who does what?</h2>
+<div class="duo">
+<div class="d"><h3>Data Analyst</h3><p>Asks what happened and why. Cleans records, writes SQL, builds dashboards and explains patterns.</p><p><strong>Skills:</strong> Excel, SQL, statistics, Python, Power BI, Tableau.</p><p><strong>Roles:</strong> reporting analyst, BI analyst, product analyst.</p></div>
+<div class="b"><h3>Business Analyst</h3><p>Asks what should change and how. Gathers requirements, maps processes and aligns teams.</p><p><strong>Skills:</strong> communication, documentation, process mapping, Jira, basic SQL.</p><p><strong>Roles:</strong> IT business analyst, process analyst, functional consultant.</p></div>
+</div></section>
+
+<section id="test" class="w"><div class="quiz">
+<h2>Tip the scale</h2>
+<div class="scale"><div class="beam" id="beam"><span>Data</span><span>Business</span></div></div>
+<p id="q" aria-live="polite"></p><div id="ans"></div>
+</div></section>
+
+<section id="pay" class="w"><h2>Salary signals</h2><p>Published 2026 averages for Bangalore. The sources differ, so read them as signposts, not a like for like contest.</p>
+<div class="bar"><span>Data analyst, fresher (AmbitionBox)</span><i style="--v:33%;--c:#8fc0ea">₹4.8 LPA</i></div>
+<div class="bar"><span>Data analyst, 3 to 6 years (AmbitionBox)</span><i style="--v:55%;--c:#8fc0ea">₹8 LPA</i></div>
+<div class="bar"><span>Associate business analyst (PayScale base)</span><i style="--v:36%;--c:var(--gold)">₹5.2 LPA</i></div>
+<div class="bar"><span>Senior business analyst (PayScale base)</span><i style="--v:100%;--c:var(--gold)">₹14.5 LPA</i></div>
+</section>
+
+<section id="tools" class="w"><h2>Pick your next skill</h2><p>Live online options for Bangalore learners.</p>
+<div class="grid">
+<a class="tool" style="--c:var(--orange)" href="https://www.justacademy.co/job-bootcamp-detail/bangalore/data-analytics-bootcamp-in-bangalore-online-interactive-training-with-real-world-projects"><h3>Data Analytics Bootcamp</h3><p>Interactive training with real world projects.</p><u>View the bootcamp</u></a>
+<a class="tool" style="--c:#1f447e" href="https://www.justacademy.co/course-detail/bangalore/tableau-training-in-bangalore"><h3>Tableau Training</h3><p>Explore data visually and build dashboards.</p><u>View Tableau course</u></a>
+<a class="tool" style="--c:var(--gold)" href="https://www.justacademy.co/course-detail/bangalore/microsoft-power-bi-training-in-bangalore"><h3>Microsoft Power BI</h3><p>Model data and report answers at a glance.</p><u>View Power BI course</u></a>
+<a class="tool" style="--c:var(--blue)" href="https://www.justacademy.co/course-detail/bangalore/python-training-in-bangalore"><h3>Python Training</h3><p>Clean files and automate repeat work.</p><u>View Python course</u></a>
+</div></section>
+
+<section id="read" class="shelf"><div class="w"><h2>Read before you choose</h2>
+<div class="grid">
+<a class="read" style="--c:var(--sun)" href="https://www.justacademy.co/blog-detail/data-analytics-vs-business-analytics-in-2027-skills-tools-job-roles-and-salary-comparison-in-india">Data Analytics vs Business Analytics: the full 2027 comparison</a>
+<a class="read" style="--c:var(--blue)" href="https://www.justacademy.co/blog-detail/how-companies-use-data-analytics-for-better-business-decisions">How companies use data analytics for better decisions</a>
+<a class="read" style="--c:var(--orange)" href="https://www.justacademy.co/blog-detail/what-recruiters-expect-from-freshers-entering-it-industry">What recruiters expect from IT freshers</a>
+<a class="read" style="--c:var(--gold)" href="https://www.justacademy.co/blog-detail/how-freshers-can-improve-their-chances-of-getting-it-jobs">How freshers can improve their chances of IT jobs</a>
+</div></div></section>
+
+<footer><div class="w"><h2>Stay curious. Question the chart.</h2><p>A career guide for 2027 learners. <a href="#roles">Compare the roles again</a></p></div></footer>
+
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),N=240,cols=['#ffd43b','#62a8e0','#e8762d','#fff'];
+let W,H,mode=0;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const P=[...Array(N)].map((_,i)=>({x:0,y:0,rx:Math.random(),ry:Math.random(),i}));
+function target(p){
+ const i=p.i;
+ if(mode==1){const b=i%6,n=Math.floor(i/6),h=[.35,.5,.42,.7,.62,.95][b];
+  return[W*(b+.5)/6+(n%5-2)*9,H-12-Math.floor(n/5)*(H-30)*h/8]}
+ if(mode==2){const k=i%4,a=i/N*Math.PI*14,cx=W*(k+.5)/4,cy=H*(k%2?.68:.32),r=Math.min(W/10,52);
+  if(i<80){const s=i%3,t=Math.floor(i/3)/27,x1=W*(s+.5)/4,y1=H*(s%2?.68:.32);
+   return[x1+t*W/4,y1+t*H*(s%2?-.36:.36)]}
+  return[cx+Math.cos(a)*r,cy+Math.sin(a)*r]}
+ return[p.rx*W,p.ry*H]}
+function size(){W=c.width=c.clientWidth;H=c.height=c.clientHeight;draw(true)}
+function draw(jump){x.clearRect(0,0,W,H);
+ for(const p of P){const[tx,ty]=target(p),e=jump===true||still?1:.07;
+  p.x+=(tx-p.x)*e;p.y+=(ty-p.y)*e;x.fillStyle=cols[mode==1?p.i%6%3:p.i%4];
+  x.beginPath();x.arc(p.x,p.y,3.5,0,7);x.fill()}}
+(function loop(){draw();requestAnimationFrame(loop)})();
+addEventListener('resize',size);size();
+const caps=['Thousands of orders, clicks and complaints. No story yet.','The data analyst finds the pattern: what rose, what fell and why.','The business analyst designs the next steps: who acts, in what order.'];
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=+b.dataset.m;cap.textContent=caps[mode];
+ document.querySelectorAll('[data-m]').forEach(o=>o.setAttribute('aria-pressed',o==b))});
+
+const Q=[['A total looks wrong. You first','Trace it in the data','Ask who entered it'],['Your ideal afternoon','Writing a tricky query','Running a lively workshop'],['You feel proud when','A hidden pattern appears','Two teams finally agree'],['A slow process makes you','Measure every step','Redesign the steps']];
+let n=0,s=0;
+function ask(){
+ if(n==Q.length){q.textContent=s<0?'You lean towards Data Analytics. Start with SQL.':s>0?'You lean towards Business Analytics. Start with process mapping.':'Perfectly balanced. Look at BI and product analyst roles.';
+  ans.innerHTML='<button>Try again</button>';ans.firstChild.onclick=()=>{n=s=0;beam.style.transform='';ask()};return}
+ q.textContent=Q[n][0];ans.innerHTML='';
+ [1,2].forEach(k=>{const b=document.createElement('button');b.textContent=Q[n][k];
+  b.onclick=()=>{s+=k==1?-1:1;n++;beam.style.transform=`rotate(${s*3}deg)`;ask()};ans.append(b)})}
+ask();
+</script>
+</body>
+</html>
